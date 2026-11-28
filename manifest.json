@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "VTOP Bulk Material Downloader",
+  "version": "1.0",
+  "description": "Select and bulk download course materials.",
+  "content_scripts": [
+    {
+      "matches": ["*://vtop.vit.ac.in/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
